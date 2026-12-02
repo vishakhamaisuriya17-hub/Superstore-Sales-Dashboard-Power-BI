@@ -162,7 +162,7 @@ The Home Page makes navigation between report pages simple and convenient.
 
 ### Screenshot
 
-![Home Page](Screenshots/Home_Page.png)
+![Home Page](Superstore-Sales-Dashboard/Screenshorts/Home_Page.png)
 <img width="1317" height="737" alt="image" src="https://github.com/user-attachments/assets/344d076a-b732-4837-9480-0bd2b8903e08" />
 
 
@@ -269,7 +269,7 @@ This makes the dashboard more dynamic and useful for business analysis.
 
 ### Screenshot
 
-![Sales Dashboard](Screenshots/Sales_Dashboard.png)
+![Sales Dashboard](Superstore-Sales-Dashboard/Screenshorts/Sales_Dashboard.png)
 <img width="1317" height="736" alt="image" src="https://github.com/user-attachments/assets/0f2e3b05-78cd-4953-b1f8-0503df3e8f6c" />
 
 
@@ -312,7 +312,7 @@ This page is useful for examining individual transactions and understanding the 
 
 ### Screenshot
 
-![Order Details](Screenshots/Order_Details.png)
+![Order Details](Superstore-Sales-Dashboard/Screenshorts/Order_Details.png)
 <img width="1312" height="737" alt="image" src="https://github.com/user-attachments/assets/8996dbaa-9f4c-4dbd-8904-c8f4a5afcee2" />
 
 
