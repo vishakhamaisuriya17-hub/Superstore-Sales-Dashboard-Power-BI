@@ -476,9 +476,6 @@ Superstore-Sales-Dashboard/
 │   ├── Sales_Dashboard.png
 │   └── Order_Details.png
 │
-├── Documentation/
-│   └── PR1_Project_Instructions.pdf
-│
 └── README.md
 ```
 
