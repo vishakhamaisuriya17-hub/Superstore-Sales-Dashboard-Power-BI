@@ -521,6 +521,19 @@ Overall, this project strengthened my practical understanding of Power BI, data 
 
 ---
 
+## Author
+
+**Vishakha Maisuriya**
+
+GitHub: [@vishakhamaisuriya17-hub](https://github.com/vishakhamaisuriya17-hub)
+
+## Project Repository
+
+[Superstore Sales Dashboard – Power BI](https://github.com/vishakhamaisuriya17-hub/Superstore-Sales-Dashboard-Power-BI)
+
+---
+**Developed by Vishakha Maisuriya | Power BI Project**
+
 **Project:** Superstore Sales Dashboard
 
 **Tool:** Microsoft Power BI Desktop
@@ -528,3 +541,4 @@ Overall, this project strengthened my practical understanding of Power BI, data 
 **Institute:** Red & White Skill Education
 
 **Subject:** Power BI – Practical Report 1
+
