@@ -266,6 +266,41 @@ Selecting a data point in one visual can filter or highlight related information
 
 This makes the dashboard more dynamic and useful for business analysis.
 
+## KPI Measures
+
+The dashboard includes four key performance indicators to monitor overall business performance.
+
+| KPI | DAX Measure | Description |
+|---|---|---|
+| Total Sales | `Total Sales = SUM(Orders[Sales])` | Calculates total revenue generated. |
+| Total Profit | `Total Profit = SUM(Orders[Profit])` | Calculates total profit earned. |
+| Total Quantity | `Total Quantity = SUM(Orders[Quantity])` | Calculates the total quantity of products sold. |
+| Average Discount | `Average Discount = AVERAGE(Orders[Discount])` | Calculates the average discount offered. |
+
+### DAX Measures
+
+**1. Total Sales**
+```dax
+Total Sales = SUM(Orders[Sales])
+```
+
+**2. Total Profit**
+```dax
+Total Profit = SUM(Orders[Profit])
+```
+
+**3. Total Quantity**
+```dax
+Total Quantity = SUM(Orders[Quantity])
+```
+
+**4. Average Discount**
+```dax
+Average Discount = AVERAGE(Orders[Discount])
+```
+
+These measures dynamically calculate KPI values based on the selected slicers and filters in the dashboard.
+
 ### Screenshot
 
 ![Sales Dashboard](Superstore-Sales-Dashboard/Screenshorts/Sales_Dashboard.png)
